@@ -76,6 +76,7 @@ while m_hp > 0 or p_hp > 0:
                                     print("You can't use that anymore.")
                                     wt = 1
                                     ag = 0
+                                    wait = 0
                                 else:
                                     pmv_i = 1
                                     turn = 1
@@ -123,6 +124,8 @@ while m_hp > 0 or p_hp > 0:
         skip = 0
     if pmv_i == 1:
         limit_swipe = limit_swipe + 1
+    if limit_swipe > 3:
+        wait = 1
     if mskip == 0:
         mmv_i = random.randint(0, 2)
     elif mskip == 1:
